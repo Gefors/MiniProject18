@@ -1,0 +1,38 @@
+.top{
+    height: 100px;
+}
+
+.scrollable{
+    overflow-y: scroll; height:400px;
+    overflow-x: hidden;
+}
+
+.product table th{
+    width: 20%;
+}
+
+.list{
+    list-style: none;
+
+}
+
+.offer{
+    overflow-y: scroll; height:400px;
+    overflow-x: hidden;
+}
+
+.notification{
+    overflow-y: scroll; height:800px !important;
+}
+
+#notification-badge {
+    text-decoration: none;
+    color: red;
+}
+
+#usernameText {
+    text-decoration: none;
+    margin-left: 10px;
+    color: var(--bs-nav-link-color);
+}
+

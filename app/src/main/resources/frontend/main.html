@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Store</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+
+
+    <div>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary navcolor">
+            <div class="container">
+                
+              <a class="navbar-brand" href="#">Navbar</a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                  <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Shop</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="listing.html">My Listing</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="account.html">Account</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link justify-content-end" aria-current="page" id="notificationButton" href="notification.html">
+                      <i class="fa-regular fa-bell"></i>
+                    </a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-item" aria-current="page" id="notification-badge"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link justify-content-end" aria-current="page" id="usernameText">Logged in as</a>
+                  </li>
+                  
+                </ul>
+              </div>
+            </div>
+          </nav>
+    </div>
+    <div class="container">
+      <div class="row">
+        <header>
+          <h1>Welcome to the Marketplace!</h1>
+          <p>Buy listed products.</p>
+          <form class="mb-3" action="" method="get">
+            <div class="search-filters">
+              <label for="product-type">Product Type:</label>
+              <select id="product-type" name="product_type">
+                <option value="">All</option>
+                <option value="tech">Tech</option>
+                <option value="fashion">Fashion</option>
+                <option value="garden">Garden</option>
+                <option value="home">Home</option>
+              </select>
+              
+              <label for="price-range">Price Range:</label>
+              <input type="number" id="price-min" name="price_min" min="0" placeholder="Min">
+              <input type="number" id="price-max" name="price_max" min="0" placeholder="Max">
+            
+              <label for="condition">Condition:</label>
+              <select id="condition" name="condition">
+                <option value="">All</option>
+                <option value="new">New</option>
+                <option value="very_good">Very good</option>
+                <option value="good">Good</option>
+                <option value="not_working_properly">Not working properly</option>
+
+              
+              </select>
+              <button onclick="search()" type="button">Search</button>
+            </div>
+          </form>
+          
+        </header>
+        <div class="col">
+          <section class="products">
+            <h2>Products</h2>
+            <article class="product">
+                <section class="products scrollable">
+                    <ul class="list product-list">
+                      </ul>
+                  </section>
+                
+              
+            </article>
+          </section>
+        </div>
+        <div class="col">
+            <h2>Shopping Cart</h2>
+            <section class="cart scrollable">
+                <article class="cart-item">
+                  <ul class="cart-list"></ul>
+                </div>
+                
+                
+            </section>
+            
+        </div>
+      </div>
+    </div>
+
+
+    <footer></footer>
+    <script src="main.js"></script>
+    <script src="https://kit.fontawesome.com/597506ec02.js" crossorigin="anonymous"></script>
+  </body>
+</html>
